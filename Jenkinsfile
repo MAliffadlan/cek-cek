@@ -7,7 +7,7 @@
 autorePipeline(
     appName: 'cek-cek',
     appPort: 8000,
-    deployPort: 8306,
+    deployPort: 8319,
     deployName: 'cek-cek-staging',
     releaseEnvironment: 'staging',
     healthPath: '/health'
